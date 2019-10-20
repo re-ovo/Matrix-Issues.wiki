@@ -3,7 +3,7 @@ Only execute a command if a condition is met.
 
 ConditionalCommands is intended to be used when plugins have automatic commands that should only be executed if certain conditions are met. It is able to execute multiple commands, with customisable delays on each command.
 
-This feature was **modified by konsolas' ConditionalCommands project** and is already built into Matrix.   
+This feature was **modified by konsolas' ConditionalCommands project** and is already **built into Matrix.  ** 
 Original project: https://github.com/konsolas/ConditionalCommands
 ## Usage
 ```
