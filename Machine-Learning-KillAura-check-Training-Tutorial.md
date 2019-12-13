@@ -1,5 +1,5 @@
 # How to training?
-1. Delete the default "machine_learning.yml", and create a new file to replace it
+1. Delete the default "machine_learning.yml", and create a new empty file to replace it
 2. Entering the game, type command "/matrix train" to enable or disable the training task
 3. Type "/matrix train legit/hack" to switch to the Legit mode or Hack mode
 4. Fighting with Players/Mobs
