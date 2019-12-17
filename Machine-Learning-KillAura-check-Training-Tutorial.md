@@ -10,3 +10,4 @@
 1. You need to make sure that there are as many legit data as there are hack data, otherwise, it will cause inaccurate judgment.
 2. You need to fighting in different situations when training, use different styles to train it, not just use one style!
 3. You need to train at least 40 datasets to ensure that check can work accurately enough
+4. You should remove your Matrix bypass permission when you training!
