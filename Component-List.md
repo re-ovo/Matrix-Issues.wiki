@@ -1,5 +1,7 @@
 ## KillAura
-### ka.ml `Machine Learning killaura check`
-
-## Speed
-### speed.main `The main speed check`
+* ka.ml  
+  accuracy: ★★☆  
+  description: Machine Learning KillAura check  
+* ka.sprint
+  accuracy: ★★☆  
+  description: Check if player sprints while using Kill Aura 
