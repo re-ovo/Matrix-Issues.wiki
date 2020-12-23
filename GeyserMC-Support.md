@@ -21,5 +21,5 @@ You just need to install GeyserMC and Matrix, No need to modify any settings, Ma
 **1. What is "Velocity"?**  
 [Velocity](https://velocitypowered.com/) is a next-generation Minecraft proxy focused on scalability and flexibility. It allows server owners to link together multiple Minecraft servers so they may appear as one. 
 
-**2. Why can’t I find the option bungee_geysermc_support in Matrix’s config.yml?**  
+**2. Why can’t I find the option `bungee_geysermc_support` in Matrix’s config.yml?**  
 Your config.yml was outdated, please delete it and regenerate it
