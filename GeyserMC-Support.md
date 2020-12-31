@@ -1,5 +1,5 @@
 # GeyserMC Support  
-**Matrix supports GeyserMC, it will detect bedrock players and will not check if they are cheating**
+**Matrix supports GeyserMC, it can determine whether the player is a Bedrock Edition player, and does not detect whether they are cheating**
 
 ## Install GeyserMC
 GeyserMC supports 3 installation methods:
